@@ -256,7 +256,7 @@ with col1:
     st.markdown("""
     <div class="info-card">
         <div class="info-label">AI MODEL</div>
-        <div class="info-value">PyTorch CNN</div>
+        <div class="info-value">CNN</div>
     </div>
     """, unsafe_allow_html=True)
 
